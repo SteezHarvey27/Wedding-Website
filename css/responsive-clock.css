@@ -34,9 +34,7 @@
   .flipTimebox .flip-clock-divider.minutes .flip-clock-label {
     right: -68px;
   }
-  .flipTimebox .flip-clock-divider.seconds .flip-clock-label {
-    right: -69px;
-  }
+
   .flipTimebox .flip-clock-wrapper ul {
     width: 37px;
     margin: 2px;
